@@ -157,6 +157,7 @@ Amounts and customer counts reflect what the linked source reported at publicati
 - [Videotok](https://videotok.app/) - AI agents for producing video advertisements and user-generated-style videos. **Revenue:** TrustMRR reported $1,496 MRR from a Stripe-connected account ([verified profile, October 2026](https://trustmrr.com/startup/videoai)).
 - [Vidgenie.ai](https://www.vidgenie.ai/) - AI video generator for social-media content and marketing. **Revenue:** TrustMRR reported $5,502 MRR from a Stripe-connected account ([verified profile, October 2026](https://trustmrr.com/startup/vidgenie-ai)).
 - [Visualizee.ai](https://visualizee.ai/) - AI visualization tool that turns architectural sketches and floor plans into rendered images. **Revenue:** TrustMRR reported $8,184 MRR from a Stripe-connected account ([verified profile, October 2026](https://trustmrr.com/startup/visualizee-ai)).
+- [Klarviz](https://klarviz.app) - AI visualization tool that generates realistic before/after previews of room and garden renovations from user-uploaded photos. **Paid product:** freemium with paid plans at klarviz.app.
 
 ## LLM Gateways and Model APIs
 
