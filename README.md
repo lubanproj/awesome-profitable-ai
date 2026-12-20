@@ -129,6 +129,7 @@ Amounts and customer counts reflect what the linked source reported at publicati
 
 ## AI Image and Video
 
+- [Ace Data Cloud Studio](https://studio.acedata.cloud/) - Browser-based workspace for generating images, video, and other media, with configurable branded pages. **Paid product:** Offers usage-based access with credit packages ([official pricing](https://docs.acedata.cloud/en/pricing/overview)).
 - [AI SuitUp](https://www.aisuitup.com/) - AI headshot generator that turns selfies into professional portraits. **Revenue:** TrustMRR reported $1,459 in revenue over 30 days from a Stripe-connected account ([verified profile, October 2026](https://trustmrr.com/startup/ai-suitup)).
 - [Based Labs AI](https://www.basedlabs.ai/) - AI platform for creating images and videos. **Revenue:** TrustMRR reported $28,537 MRR from a Stripe-connected account ([verified profile, October 2026](https://trustmrr.com/startup/based-labs-ai)).
 - [Boothie](https://boothieapp.com/) - AI photo editor that recreates selfies in camera and film styles. **Revenue:** TrustMRR reported $42,018 MRR from a RevenueCat-connected account ([verified profile, October 2026](https://trustmrr.com/startup/boothie)).
